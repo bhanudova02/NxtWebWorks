@@ -12,21 +12,6 @@ export const projects = [
     ]
   },
   {
-    title: 'Dazzle Sportswear',
-    category: 'E-commerce / Sportswear',
-    description: 'Contributed as a UI/Frontend Developer at my previous company. Worked on building the frontend interface for Dazzle Sportswear — a premium sports apparel e-commerce brand. My role covered UI development, component building, and responsive design implementation using modern frontend technologies.',
-    role: 'UI / Frontend Developer',
-    liveUrl: 'https://www.dazzlesportswear.com/',
-    slides: [
-      '/project_image/dazzle-sportswear/1.jpg',
-      '/project_image/dazzle-sportswear/2.jpg',
-      '/project_image/dazzle-sportswear/3.jpg',
-      '/project_image/dazzle-sportswear/4.jpg',
-      '/project_image/dazzle-sportswear/5.jpg',
-      '/project_image/dazzle-sportswear/6.jpg'
-    ]
-  },
-  {
     title: 'Sanctuary Beach Estate',
     category: 'Real Estate / Landing Page',
     description: 'Sanctuary By The Beach is a premium villa-plot community by Aquinas Developers — 15 acres of gated beachside land near Pandurangapuram on the Chirala–Bapatla coast, Andhra Pradesh. We built a high-converting marketing site with cinematic hero storytelling, project highlights, lifestyle and location sections, interactive master plan, G+1 clubhouse amenities, horizontal gallery, investor testimonials, and a site-visit lead form with brochure download — positioned for Hyderabad and Vijayawada buyers seeking a walk-to-beach weekend home.',
